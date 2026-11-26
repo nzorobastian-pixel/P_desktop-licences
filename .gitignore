@@ -1,0 +1,5 @@
+*.pem
+*.key
+*.sqlite
+*.tmp
+*.lock
